@@ -1,7 +1,7 @@
 proxies:
   - name: CF优选-CF01-US
     type: vless
-    server: 103.31.5.171
+    server: 108.162.206.191
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -12,9 +12,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF02-US
+  - name: CF优选-CF02-HK
     type: vless
-    server: 103.21.244.145
+    server: 197.234.243.33
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -25,9 +25,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF03-US
+  - name: CF优选-CF03-HK
     type: vless
-    server: 131.0.74.228
+    server: 108.162.207.215
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -38,9 +38,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF04-US
+  - name: CF优选-CF04-HK
     type: vless
-    server: 162.159.119.84
+    server: 172.67.75.106
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -51,9 +51,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF05-US
+  - name: CF优选-CF05-HK
     type: vless
-    server: 162.158.179.7
+    server: 104.26.169.179
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -64,9 +64,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF06-US
+  - name: CF优选-CF06-HK
     type: vless
-    server: 141.101.126.76
+    server: 103.21.247.136
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -77,9 +77,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF07-US
+  - name: CF优选-CF07-HK
     type: vless
-    server: 103.22.200.224
+    server: 141.101.109.248
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -90,9 +90,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF08-US
+  - name: CF优选-CF08-HK
     type: vless
-    server: 104.25.109.104
+    server: 198.41.242.112
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -103,9 +103,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF09-US
+  - name: CF优选-CF09-HK
     type: vless
-    server: 198.41.253.75
+    server: 198.41.198.118
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -116,9 +116,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF10-US
+  - name: CF优选-CF10-HK
     type: vless
-    server: 104.23.226.218
+    server: 197.234.241.184
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -129,9 +129,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF11-US
+  - name: CF优选-CF11-HK
     type: vless
-    server: 103.22.201.103
+    server: 141.101.86.30
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -142,9 +142,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF12-US
+  - name: CF优选-CF12-HK
     type: vless
-    server: 104.26.133.102
+    server: 190.93.254.62
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -164,17 +164,17 @@ proxy-groups:
     tolerance: 50
     proxies:
       - CF优选-CF01-US
-      - CF优选-CF02-US
-      - CF优选-CF03-US
-      - CF优选-CF04-US
-      - CF优选-CF05-US
-      - CF优选-CF06-US
-      - CF优选-CF07-US
-      - CF优选-CF08-US
-      - CF优选-CF09-US
-      - CF优选-CF10-US
-      - CF优选-CF11-US
-      - CF优选-CF12-US
+      - CF优选-CF02-HK
+      - CF优选-CF03-HK
+      - CF优选-CF04-HK
+      - CF优选-CF05-HK
+      - CF优选-CF06-HK
+      - CF优选-CF07-HK
+      - CF优选-CF08-HK
+      - CF优选-CF09-HK
+      - CF优选-CF10-HK
+      - CF优选-CF11-HK
+      - CF优选-CF12-HK
 
 # 分流：国内直连，其他走代理
 rule-providers:
