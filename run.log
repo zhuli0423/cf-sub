@@ -2629,3 +2629,40 @@ urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
   104.21.68.199 [HK] 延迟 3ms  速度 3971kbps
 [2026-12-10 04:01:19] 生成订阅...
 生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
+[2026-12-10 04:01:23] 已推送到 GitHub
+[2026-12-10 04:01:23] 完成
+[2026-12-11 04:00:05] 开始测速...
+获取 Cloudflare 官方 IP 段...
+共 15 个段
+对照：域名方式 HTTPS 下载（应成功）...
+  域名 HTTPS 正常（1000 字节）
+抽样 375 个 IP 测延迟...
+延迟可用 375 个
+取延迟最好的 80 个查定位...
+定位成功 75 个，其中定位美国 31 个
+取前 40 个（美国优先）测下载速度...
+速度可用 35 个
+---- 失败诊断（前几条）----
+  [trace] 131.0.73.254 -> SSLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1129)
+  [trace] 104.17.121.198 -> SSLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1129)
+  [trace] 103.21.247.193 -> SSLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1129)
+  [trace] 103.31.4.171 -> timeout: _ssl.c:1112: The handshake operation timed out
+  [speed] 198.41.205.122 -> SSLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1129)
+  [speed] 198.41.177.169 -> SSLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1129)
+  [speed] 104.20.85.244 -> SSLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1129)
+  [speed] 188.114.99.81 -> SSLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1129)
+写入 preferred_ips.txt，共 12 个优选 IP
+  198.41.154.220 [US] 延迟 2ms  速度 4024kbps
+  173.245.59.80 [US] 延迟 2ms  速度 4067kbps
+  103.21.247.69 [US] 延迟 2ms  速度 4024kbps
+  162.159.255.228 [US] 延迟 2ms  速度 1595kbps
+  198.41.182.29 [US] 延迟 4ms  速度 3992kbps
+  104.27.62.110 [US] 延迟 6ms  速度 1886kbps
+  103.31.6.213 [US] 延迟 6ms  速度 1914kbps
+  172.65.128.174 [US] 延迟 6ms  速度 3993kbps
+  162.158.192.16 [US] 延迟 6ms  速度 3985kbps
+  103.22.201.0 [US] 延迟 6ms  速度 187kbps
+  198.41.167.182 [US] 延迟 6ms  速度 4113kbps
+  197.234.243.54 [US] 延迟 6ms  速度 3727kbps
+[2026-12-11 04:01:06] 生成订阅...
+生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
