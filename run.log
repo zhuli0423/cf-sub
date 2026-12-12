@@ -2694,3 +2694,38 @@ urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
   104.24.178.9 [US] 延迟 6ms  速度 4134kbps
 [2026-12-12 04:00:20] 生成订阅...
 生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
+[2026-12-12 04:00:24] 已推送到 GitHub
+[2026-12-12 04:00:24] 完成
+[2026-12-13 04:00:05] 开始测速...
+获取 Cloudflare 官方 IP 段...
+共 15 个段
+对照：域名方式 HTTPS 下载（应成功）...
+  域名 HTTPS 正常（1000 字节）
+抽样 375 个 IP 测延迟...
+延迟可用 375 个
+取延迟最好的 80 个查定位...
+定位成功 74 个，其中定位美国 18 个
+取前 40 个（美国优先）测下载速度...
+速度可用 40 个
+---- 失败诊断（前几条）----
+  [trace] 104.24.164.189 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+  [trace] 108.162.200.60 -> timeout: _ssl.c:1112: The handshake operation timed out
+  [trace] 162.159.218.55 -> timeout: _ssl.c:1112: The handshake operation timed out
+  [trace] 131.0.72.116 -> timeout: _ssl.c:1112: The handshake operation timed out
+  [trace] 103.31.6.78 -> timeout: _ssl.c:1112: The handshake operation timed out
+  [trace] 104.27.207.26 -> timeout: _ssl.c:1112: The handshake operation timed out
+写入 preferred_ips.txt，共 12 个优选 IP
+  104.22.187.14 [US] 延迟 5ms  速度 2523kbps
+  162.159.76.185 [US] 延迟 5ms  速度 142kbps
+  162.158.189.12 [US] 延迟 5ms  速度 3986kbps
+  141.101.95.254 [US] 延迟 6ms  速度 4088kbps
+  188.114.100.50 [US] 延迟 6ms  速度 4117kbps
+  173.245.57.40 [US] 延迟 6ms  速度 2868kbps
+  103.21.244.58 [US] 延迟 7ms  速度 145kbps
+  197.234.243.21 [US] 延迟 7ms  速度 3920kbps
+  141.101.105.15 [US] 延迟 7ms  速度 2804kbps
+  103.21.245.247 [US] 延迟 7ms  速度 3955kbps
+  103.31.4.94 [US] 延迟 7ms  速度 4038kbps
+  131.0.73.46 [US] 延迟 7ms  速度 4042kbps
+[2026-12-13 04:01:20] 生成订阅...
+生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
