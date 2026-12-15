@@ -7,7 +7,7 @@
     {
       "type": "vless",
       "tag": "CF优选-CF01-US",
-      "server": "162.159.161.67",
+      "server": "141.101.112.218",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -29,7 +29,7 @@
     {
       "type": "vless",
       "tag": "CF优选-CF02-US",
-      "server": "131.0.75.84",
+      "server": "172.66.32.57",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -51,7 +51,7 @@
     {
       "type": "vless",
       "tag": "CF优选-CF03-US",
-      "server": "188.114.97.162",
+      "server": "131.0.73.30",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -73,7 +73,7 @@
     {
       "type": "vless",
       "tag": "CF优选-CF04-US",
-      "server": "198.41.171.15",
+      "server": "104.21.102.212",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -94,8 +94,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF05-US",
-      "server": "131.0.72.131",
+      "tag": "CF优选-CF05-HK",
+      "server": "103.22.200.93",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -116,8 +116,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF06-US",
-      "server": "173.245.58.34",
+      "tag": "CF优选-CF06-HK",
+      "server": "131.0.75.1",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -138,8 +138,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF07-US",
-      "server": "108.162.251.154",
+      "tag": "CF优选-CF07-HK",
+      "server": "103.21.246.220",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -160,8 +160,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF08-US",
-      "server": "103.22.201.194",
+      "tag": "CF优选-CF08-HK",
+      "server": "103.22.200.162",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -182,8 +182,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF09-US",
-      "server": "103.31.5.202",
+      "tag": "CF优选-CF09-HK",
+      "server": "103.22.200.149",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -204,8 +204,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF10-US",
-      "server": "188.114.101.19",
+      "tag": "CF优选-CF10-HK",
+      "server": "104.24.192.203",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -226,8 +226,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF11-US",
-      "server": "104.26.191.238",
+      "tag": "CF优选-CF11-HK",
+      "server": "103.21.245.107",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -248,8 +248,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF12-US",
-      "server": "104.27.143.35",
+      "tag": "CF优选-CF12-HK",
+      "server": "173.245.58.78",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -276,14 +276,14 @@
         "CF优选-CF02-US",
         "CF优选-CF03-US",
         "CF优选-CF04-US",
-        "CF优选-CF05-US",
-        "CF优选-CF06-US",
-        "CF优选-CF07-US",
-        "CF优选-CF08-US",
-        "CF优选-CF09-US",
-        "CF优选-CF10-US",
-        "CF优选-CF11-US",
-        "CF优选-CF12-US"
+        "CF优选-CF05-HK",
+        "CF优选-CF06-HK",
+        "CF优选-CF07-HK",
+        "CF优选-CF08-HK",
+        "CF优选-CF09-HK",
+        "CF优选-CF10-HK",
+        "CF优选-CF11-HK",
+        "CF优选-CF12-HK"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "5m",

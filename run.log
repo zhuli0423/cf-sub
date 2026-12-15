@@ -2787,3 +2787,34 @@ urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
   104.27.143.35 [US] 延迟 7ms  速度 4021kbps
 [2026-12-15 04:01:05] 生成订阅...
 生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
+[2026-12-15 04:01:09] 已推送到 GitHub
+[2026-12-15 04:01:09] 完成
+[2026-12-16 04:00:05] 开始测速...
+获取 Cloudflare 官方 IP 段...
+共 15 个段
+对照：域名方式 HTTPS 下载（应成功）...
+  域名 HTTPS 也失败：HTTPError: HTTP Error 403: Forbidden
+抽样 375 个 IP 测延迟...
+延迟可用 375 个
+取延迟最好的 80 个查定位...
+定位成功 79 个，其中定位美国 4 个
+取前 40 个（美国优先）测下载速度...
+速度可用 40 个
+---- 失败诊断（前几条）----
+  [sanity-domain] speed.cloudflare.com -> HTTPError: HTTP Error 403: Forbidden
+  [trace] 162.158.233.151 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+写入 preferred_ips.txt，共 12 个优选 IP
+  141.101.112.218 [US] 延迟 4ms  速度 36kbps
+  172.66.32.57 [US] 延迟 5ms  速度 36kbps
+  131.0.73.30 [US] 延迟 6ms  速度 36kbps
+  104.21.102.212 [US] 延迟 7ms  速度 38kbps
+  103.22.200.93 [HK] 延迟 2ms  速度 36kbps
+  131.0.75.1 [HK] 延迟 3ms  速度 37kbps
+  103.21.246.220 [HK] 延迟 3ms  速度 4568kbps
+  103.22.200.162 [HK] 延迟 4ms  速度 38kbps
+  103.22.200.149 [HK] 延迟 4ms  速度 36kbps
+  104.24.192.203 [HK] 延迟 4ms  速度 36kbps
+  103.21.245.107 [HK] 延迟 4ms  速度 37kbps
+  173.245.58.78 [HK] 延迟 4ms  速度 38kbps
+[2026-12-16 04:00:26] 生成订阅...
+生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
