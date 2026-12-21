@@ -1,7 +1,7 @@
 proxies:
   - name: CF优选-CF01-US
     type: vless
-    server: 104.18.247.185
+    server: 198.41.238.92
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -14,7 +14,7 @@ proxies:
         Host: zhulishcn.us.ci
   - name: CF优选-CF02-US
     type: vless
-    server: 141.101.90.120
+    server: 108.162.220.109
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -27,7 +27,7 @@ proxies:
         Host: zhulishcn.us.ci
   - name: CF优选-CF03-US
     type: vless
-    server: 103.21.244.36
+    server: 197.234.243.83
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -40,7 +40,7 @@ proxies:
         Host: zhulishcn.us.ci
   - name: CF优选-CF04-US
     type: vless
-    server: 103.21.245.232
+    server: 141.101.116.251
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -51,9 +51,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF05-HK
+  - name: CF优选-CF05-US
     type: vless
-    server: 172.64.142.220
+    server: 141.101.83.159
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -64,9 +64,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF06-HK
+  - name: CF优选-CF06-US
     type: vless
-    server: 141.101.84.210
+    server: 104.17.156.53
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -77,9 +77,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF07-HK
+  - name: CF优选-CF07-US
     type: vless
-    server: 190.93.243.174
+    server: 108.162.217.130
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -90,9 +90,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF08-HK
+  - name: CF优选-CF08-US
     type: vless
-    server: 103.31.7.90
+    server: 198.41.248.154
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -103,9 +103,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF09-HK
+  - name: CF优选-CF09-US
     type: vless
-    server: 173.245.59.78
+    server: 188.114.99.59
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -116,9 +116,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF10-HK
+  - name: CF优选-CF10-US
     type: vless
-    server: 103.21.244.145
+    server: 190.93.241.50
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -129,9 +129,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF11-HK
+  - name: CF优选-CF11-US
     type: vless
-    server: 103.21.245.238
+    server: 188.114.108.208
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -142,9 +142,9 @@ proxies:
       path: /proxyip=ProxyIP.US.CMLiussss.Net
       headers:
         Host: zhulishcn.us.ci
-  - name: CF优选-CF12-HK
+  - name: CF优选-CF12-US
     type: vless
-    server: 162.159.161.154
+    server: 172.69.109.95
     port: 443
     uuid: 6624c4a7-a0fc-441d-8fc1-f578c66d122b
     tls: true
@@ -167,14 +167,14 @@ proxy-groups:
       - CF优选-CF02-US
       - CF优选-CF03-US
       - CF优选-CF04-US
-      - CF优选-CF05-HK
-      - CF优选-CF06-HK
-      - CF优选-CF07-HK
-      - CF优选-CF08-HK
-      - CF优选-CF09-HK
-      - CF优选-CF10-HK
-      - CF优选-CF11-HK
-      - CF优选-CF12-HK
+      - CF优选-CF05-US
+      - CF优选-CF06-US
+      - CF优选-CF07-US
+      - CF优选-CF08-US
+      - CF优选-CF09-US
+      - CF优选-CF10-US
+      - CF优选-CF11-US
+      - CF优选-CF12-US
 
 # 分流：国内直连，其他走代理
 rule-providers:
