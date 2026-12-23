@@ -7,7 +7,7 @@
     {
       "type": "vless",
       "tag": "CF优选-CF01-US",
-      "server": "197.234.241.40",
+      "server": "103.22.201.99",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -28,8 +28,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF02-HK",
-      "server": "108.162.219.12",
+      "tag": "CF优选-CF02-US",
+      "server": "103.31.5.108",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -50,8 +50,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF03-HK",
-      "server": "131.0.73.182",
+      "tag": "CF优选-CF03-US",
+      "server": "104.20.228.16",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -72,8 +72,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF04-HK",
-      "server": "104.16.26.18",
+      "tag": "CF优选-CF04-US",
+      "server": "103.22.201.90",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -94,8 +94,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF05-HK",
-      "server": "141.101.79.117",
+      "tag": "CF优选-CF05-US",
+      "server": "141.101.109.124",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -116,8 +116,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF06-HK",
-      "server": "108.162.219.240",
+      "tag": "CF优选-CF06-US",
+      "server": "190.93.242.11",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -138,8 +138,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF07-HK",
-      "server": "103.22.201.130",
+      "tag": "CF优选-CF07-US",
+      "server": "103.22.200.110",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -160,8 +160,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF08-HK",
-      "server": "103.21.246.142",
+      "tag": "CF优选-CF08-US",
+      "server": "198.41.129.166",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -182,8 +182,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF09-HK",
-      "server": "103.22.203.64",
+      "tag": "CF优选-CF09-US",
+      "server": "103.21.245.29",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -204,8 +204,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF10-HK",
-      "server": "131.0.74.142",
+      "tag": "CF优选-CF10-US",
+      "server": "103.21.246.245",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -226,8 +226,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF11-HK",
-      "server": "172.65.73.1",
+      "tag": "CF优选-CF11-US",
+      "server": "162.159.36.116",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -248,8 +248,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF12-HK",
-      "server": "103.21.246.73",
+      "tag": "CF优选-CF12-US",
+      "server": "172.68.180.136",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -273,17 +273,17 @@
       "tag": "🚀 CF优选",
       "outbounds": [
         "CF优选-CF01-US",
-        "CF优选-CF02-HK",
-        "CF优选-CF03-HK",
-        "CF优选-CF04-HK",
-        "CF优选-CF05-HK",
-        "CF优选-CF06-HK",
-        "CF优选-CF07-HK",
-        "CF优选-CF08-HK",
-        "CF优选-CF09-HK",
-        "CF优选-CF10-HK",
-        "CF优选-CF11-HK",
-        "CF优选-CF12-HK"
+        "CF优选-CF02-US",
+        "CF优选-CF03-US",
+        "CF优选-CF04-US",
+        "CF优选-CF05-US",
+        "CF优选-CF06-US",
+        "CF优选-CF07-US",
+        "CF优选-CF08-US",
+        "CF优选-CF09-US",
+        "CF优选-CF10-US",
+        "CF优选-CF11-US",
+        "CF优选-CF12-US"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "5m",
