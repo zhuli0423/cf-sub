@@ -3073,3 +3073,34 @@ urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
   172.68.180.136 [US] 延迟 7ms  速度 4461kbps
 [2026-12-24 04:01:44] 生成订阅...
 生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
+[2026-12-24 04:01:47] 已推送到 GitHub
+[2026-12-24 04:01:47] 完成
+[2026-12-25 04:00:04] 开始测速...
+获取 Cloudflare 官方 IP 段...
+共 15 个段
+对照：域名方式 HTTPS 下载（应成功）...
+  域名 HTTPS 正常（1000 字节）
+抽样 375 个 IP 测延迟...
+延迟可用 375 个
+取延迟最好的 80 个查定位...
+定位成功 79 个，其中定位美国 2 个
+取前 40 个（美国优先）测下载速度...
+速度可用 39 个
+---- 失败诊断（前几条）----
+  [trace] 197.234.243.37 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+  [speed] 131.0.73.120 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+写入 preferred_ips.txt，共 12 个优选 IP
+  103.31.5.95 [US] 延迟 7ms  速度 4256kbps
+  103.21.246.126 [US] 延迟 8ms  速度 4357kbps
+  103.22.201.245 [HK] 延迟 2ms  速度 4478kbps
+  108.162.212.249 [HK] 延迟 2ms  速度 4428kbps
+  162.158.124.183 [HK] 延迟 2ms  速度 4047kbps
+  131.0.74.126 [HK] 延迟 2ms  速度 4398kbps
+  190.93.252.42 [HK] 延迟 4ms  速度 2972kbps
+  103.31.5.154 [HK] 延迟 4ms  速度 4482kbps
+  172.64.112.169 [HK] 延迟 4ms  速度 4514kbps
+  197.234.241.185 [HK] 延迟 4ms  速度 4260kbps
+  141.101.105.43 [HK] 延迟 4ms  速度 4464kbps
+  141.101.69.244 [HK] 延迟 4ms  速度 4421kbps
+[2026-12-25 04:00:24] 生成订阅...
+生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
