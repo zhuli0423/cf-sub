@@ -3172,3 +3172,40 @@ urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
   104.27.0.177 [US] 延迟 6ms  速度 3824kbps
 [2026-12-27 04:01:53] 生成订阅...
 生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
+[2026-12-27 04:01:56] 已推送到 GitHub
+[2026-12-27 04:01:56] 完成
+[2026-12-28 04:00:05] 开始测速...
+获取 Cloudflare 官方 IP 段...
+共 15 个段
+对照：域名方式 HTTPS 下载（应成功）...
+  域名 HTTPS 也失败：HTTPError: HTTP Error 403: Forbidden
+抽样 375 个 IP 测延迟...
+延迟可用 375 个
+取延迟最好的 80 个查定位...
+定位成功 76 个，其中定位美国 1 个
+取前 40 个（美国优先）测下载速度...
+速度可用 35 个
+---- 失败诊断（前几条）----
+  [sanity-domain] speed.cloudflare.com -> HTTPError: HTTP Error 403: Forbidden
+  [trace] 198.41.156.235 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+  [trace] 162.159.14.198 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+  [trace] 173.245.61.249 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+  [speed] 173.245.49.18 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+  [speed] 190.93.253.255 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+  [speed] 108.162.233.204 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+  [speed] 104.17.63.36 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+写入 preferred_ips.txt，共 12 个优选 IP
+  141.101.101.93 [US] 延迟 4ms  速度 37kbps
+  198.41.169.78 [HK] 延迟 2ms  速度 36kbps
+  162.158.218.62 [HK] 延迟 2ms  速度 35kbps
+  108.162.252.97 [HK] 延迟 3ms  速度 37kbps
+  103.31.4.145 [HK] 延迟 3ms  速度 36kbps
+  162.159.233.216 [HK] 延迟 3ms  速度 36kbps
+  141.101.89.123 [HK] 延迟 3ms  速度 36kbps
+  108.162.242.91 [HK] 延迟 3ms  速度 36kbps
+  131.0.74.99 [HK] 延迟 3ms  速度 37kbps
+  172.64.85.44 [HK] 延迟 4ms  速度 36kbps
+  162.159.14.198 [??] 延迟 4ms  速度 36kbps
+  172.64.205.50 [HK] 延迟 4ms  速度 4331kbps
+[2026-12-28 04:00:22] 生成订阅...
+生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
