@@ -6,8 +6,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF01-HK",
-      "server": "141.101.71.5",
+      "tag": "CF优选-CF01-US",
+      "server": "173.245.62.197",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -28,8 +28,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF02-HK",
-      "server": "131.0.75.68",
+      "tag": "CF优选-CF02-US",
+      "server": "104.27.59.97",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -50,8 +50,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF03-HK",
-      "server": "197.234.242.166",
+      "tag": "CF优选-CF03-US",
+      "server": "172.71.246.104",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -72,8 +72,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF04-HK",
-      "server": "103.22.203.201",
+      "tag": "CF优选-CF04-US",
+      "server": "131.0.72.181",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -94,8 +94,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF05-HK",
-      "server": "198.41.178.28",
+      "tag": "CF优选-CF05-US",
+      "server": "173.245.51.191",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -116,8 +116,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF06-HK",
-      "server": "108.162.195.62",
+      "tag": "CF优选-CF06-US",
+      "server": "104.19.102.128",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -138,8 +138,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF07-HK",
-      "server": "198.41.181.26",
+      "tag": "CF优选-CF07-US",
+      "server": "103.22.202.61",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -160,8 +160,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF08-HK",
-      "server": "141.101.96.171",
+      "tag": "CF优选-CF08-US",
+      "server": "172.71.240.177",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -182,8 +182,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF09-HK",
-      "server": "172.68.216.9",
+      "tag": "CF优选-CF09-US",
+      "server": "188.114.108.35",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -204,8 +204,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF10-HK",
-      "server": "188.114.102.33",
+      "tag": "CF优选-CF10-US",
+      "server": "162.158.99.170",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -226,8 +226,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF11-HK",
-      "server": "104.26.31.119",
+      "tag": "CF优选-CF11-US",
+      "server": "131.0.75.133",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -248,8 +248,8 @@
     },
     {
       "type": "vless",
-      "tag": "CF优选-CF12-HK",
-      "server": "103.21.247.196",
+      "tag": "CF优选-CF12-US",
+      "server": "141.101.99.87",
       "server_port": 443,
       "uuid": "6624c4a7-a0fc-441d-8fc1-f578c66d122b",
       "tls": {
@@ -272,18 +272,18 @@
       "type": "urltest",
       "tag": "🚀 CF优选",
       "outbounds": [
-        "CF优选-CF01-HK",
-        "CF优选-CF02-HK",
-        "CF优选-CF03-HK",
-        "CF优选-CF04-HK",
-        "CF优选-CF05-HK",
-        "CF优选-CF06-HK",
-        "CF优选-CF07-HK",
-        "CF优选-CF08-HK",
-        "CF优选-CF09-HK",
-        "CF优选-CF10-HK",
-        "CF优选-CF11-HK",
-        "CF优选-CF12-HK"
+        "CF优选-CF01-US",
+        "CF优选-CF02-US",
+        "CF优选-CF03-US",
+        "CF优选-CF04-US",
+        "CF优选-CF05-US",
+        "CF优选-CF06-US",
+        "CF优选-CF07-US",
+        "CF优选-CF08-US",
+        "CF优选-CF09-US",
+        "CF优选-CF10-US",
+        "CF优选-CF11-US",
+        "CF优选-CF12-US"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "5m",
