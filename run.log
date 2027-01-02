@@ -3394,3 +3394,36 @@ urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certifica
   188.114.106.192 [US] 延迟 6ms  速度 4354kbps
 [2027-01-02 04:02:54] 生成订阅...
 生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
+[2027-01-02 04:02:58] 已推送到 GitHub
+[2027-01-02 04:02:58] 完成
+[2027-01-03 04:00:04] 开始测速...
+获取 Cloudflare 官方 IP 段...
+共 15 个段
+对照：域名方式 HTTPS 下载（应成功）...
+  域名 HTTPS 也失败：HTTPError: HTTP Error 403: Forbidden
+抽样 375 个 IP 测延迟...
+延迟可用 375 个
+取延迟最好的 80 个查定位...
+定位成功 77 个，其中定位美国 15 个
+取前 40 个（美国优先）测下载速度...
+速度可用 40 个
+---- 失败诊断（前几条）----
+  [sanity-domain] speed.cloudflare.com -> HTTPError: HTTP Error 403: Forbidden
+  [trace] 197.234.243.172 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+  [trace] 172.67.41.194 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+  [trace] 103.31.6.14 -> SSLEOFError: EOF occurred in violation of protocol (_ssl.c:1129)
+写入 preferred_ips.txt，共 12 个优选 IP
+  104.22.112.90 [US] 延迟 2ms  速度 36kbps
+  172.71.168.17 [US] 延迟 3ms  速度 36kbps
+  104.27.100.78 [US] 延迟 3ms  速度 9kbps
+  162.159.51.48 [US] 延迟 3ms  速度 37kbps
+  141.101.97.185 [US] 延迟 5ms  速度 19kbps
+  141.101.103.142 [US] 延迟 7ms  速度 36kbps
+  103.22.201.125 [US] 延迟 7ms  速度 20kbps
+  103.21.247.113 [US] 延迟 7ms  速度 35kbps
+  162.158.123.67 [US] 延迟 7ms  速度 4494kbps
+  104.18.212.173 [US] 延迟 7ms  速度 38kbps
+  131.0.74.145 [US] 延迟 8ms  速度 37kbps
+  104.25.135.131 [US] 延迟 8ms  速度 37kbps
+[2027-01-03 04:00:19] 生成订阅...
+生成 sub.txt / clash.yaml / singbox.json，共 12 个节点（美国优先）
